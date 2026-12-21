@@ -1,14 +1,14 @@
-"""LLM Inference Engines Directory — curated registry.
+"""LLM Inference Engines Directory - curated registry.
 
 A catalog of tools for running large language models: high-throughput serving
 engines, desktop/local apps, libraries/runtimes, embedded runtimes, and routers.
-Entries are public projects/products catalogued with links — no third-party code
+Entries are public projects/products catalogued with links - no third-party code
 is vendored here.
 
 Each entry records: name, organization, category, primary language, whether it
 exposes an OpenAI-compatible API, GPU/CPU support, whether it is self-hostable,
 license, a short note about quantization/format support, and a link. Specs
-reflect public docs at time of writing — verify against the source. Curation is
+reflect public docs at time of writing - verify against the source. Curation is
 best-effort and community-correctable via PRs; uncertain fields are omitted.
 """
 
@@ -54,7 +54,7 @@ class Engine:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public inference engines / runtimes (links only).
+# Registry - curated, public inference engines / runtimes (links only).
 # ---------------------------------------------------------------------------
 ENGINES: list[Engine] = [
     # --- High-throughput serving ---
@@ -86,7 +86,7 @@ ENGINES: list[Engine] = [
            openai_compatible=True, gpu=True, quant="via backends (vLLM, etc.)",
            repo="https://github.com/bentoml/OpenLLM",
            tags=("deploy", "bentoml")),
-    Engine("Friendli / PEFT-serving", "FriendliAI", Category.serving, "—", "proprietary",
+    Engine("Friendli / PEFT-serving", "FriendliAI", Category.serving, "-", "proprietary",
            openai_compatible=True, gpu=True, self_host=False, quant="FP8, INT8",
            homepage="https://friendli.ai", tags=("managed", "fast")),
     Engine("Triton Inference Server", "NVIDIA", Category.serving, "C++/Python", "BSD-3-Clause",
@@ -107,7 +107,7 @@ ENGINES: list[Engine] = [
            openai_compatible=True, gpu=True, cpu=True, quant="GGUF (Q2–Q8)",
            repo="https://github.com/ollama/ollama", homepage="https://ollama.com",
            tags=("easy", "modelfile")),
-    Engine("LM Studio", "LM Studio", Category.local_app, "—", "proprietary (free)",
+    Engine("LM Studio", "LM Studio", Category.local_app, "-", "proprietary (free)",
            openai_compatible=True, gpu=True, cpu=True, quant="GGUF, MLX",
            homepage="https://lmstudio.ai", tags=("gui", "desktop")),
     Engine("Jan", "Jan / Menlo", Category.local_app, "TypeScript", "AGPL-3.0",
@@ -126,7 +126,7 @@ ENGINES: list[Engine] = [
            openai_compatible=True, gpu=True, cpu=True, quant="GGUF, GPTQ, AWQ, EXL2",
            repo="https://github.com/oobabooga/text-generation-webui",
            tags=("gradio", "multi-backend")),
-    Engine("Msty", "Msty", Category.local_app, "—", "proprietary (free)",
+    Engine("Msty", "Msty", Category.local_app, "-", "proprietary (free)",
            openai_compatible=True, gpu=True, cpu=True, quant="GGUF",
            homepage="https://msty.app", tags=("gui", "rag")),
 
@@ -187,7 +187,7 @@ ENGINES: list[Engine] = [
            openai_compatible=True, gpu=True, cpu=True, quant="GGUF + backends",
            repo="https://github.com/mudler/LocalAI",
            tags=("drop-in-openai", "multi-backend")),
-    Engine("OpenRouter", "OpenRouter", Category.router, "—", "proprietary",
+    Engine("OpenRouter", "OpenRouter", Category.router, "-", "proprietary",
            openai_compatible=True, self_host=False, quant="n/a (aggregator)",
            homepage="https://openrouter.ai",
            tags=("aggregator", "many-models")),

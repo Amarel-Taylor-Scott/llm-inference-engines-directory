@@ -1,0 +1,19 @@
+# LLM Inference Engines Directory
+
+> Curated, machine-readable registry and pure-stdlib Python CLI (`engine-dir`) cataloging high-throughput LLM serving engines, desktop/local apps, inference libraries, single-file/WebGPU embedded runtimes, and OpenAI-compatible gateways across GPU/CPU targets and quantization formats.
+
+## Core Documentation & Entry Points
+
+- [README.md](README.md): Categorized LLM inference engine tables, device/quantization matrix, selection rules of thumb, and CLI quick-start commands.
+- [SKILL.md](SKILL.md): Agent skill workflow and guardrails for querying, exporting, and maintaining the inference engine catalog.
+- [data.py](data.py): Typed `Engine` and `Category` registry (`ENGINES`).
+- [main.py](main.py): Zero-dependency CLI (`list`, `search`, `categories`, `stats`, `export`, `generate`, `version`).
+- [report.py](report.py): Deterministic `README.md` generator synchronized with `data.py`.
+- [CONTRIBUTING.md](CONTRIBUTING.md): Verification and submission checklist for new inference engine listings.
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.

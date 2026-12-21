@@ -1,4 +1,4 @@
-"""LLM Inference Engines Directory — CLI.
+"""LLM Inference Engines Directory - CLI.
 
 Search, filter, and export a curated registry of LLM inference engines, and
 regenerate the README from it.
